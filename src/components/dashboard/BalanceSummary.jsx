@@ -11,31 +11,29 @@ export default function BalanceSummary({ debts }) {
       label: 'Owed to You',
       amount: owedToMe,
       icon: TrendingUp,
-      gradient: 'from-emerald-500/10 to-emerald-500/5',
-      iconBg: 'bg-emerald-500/15',
-      iconColor: 'text-emerald-600',
-      amountColor: 'text-emerald-700',
+      iconBg: 'bg-[#5f7161]/10',
+      iconColor: 'text-[#4f6355]',
+      amountColor: 'text-[#4f6355]',
     },
     {
       label: 'You Owe',
       amount: iOwe,
       icon: TrendingDown,
-      gradient: 'from-red-500/10 to-red-500/5',
-      iconBg: 'bg-red-500/15',
-      iconColor: 'text-red-600',
-      amountColor: 'text-red-600',
+      iconBg: 'bg-[#a15c4d]/10',
+      iconColor: 'text-[#9a4f42]',
+      amountColor: 'text-[#9a4f42]',
     },
   ];
 
   return (
-    <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
       {cards.map((card, i) => (
         <motion.div
           key={card.label}
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: i * 0.1 }}
-          className={`relative overflow-hidden rounded-2xl bg-gradient-to-br ${card.gradient} border border-border/50 p-5`}
+          className="relative overflow-hidden rounded-2xl bg-card border border-border/60 p-5"
         >
           <div className="flex items-start justify-between">
             <div>

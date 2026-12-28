@@ -9,50 +9,19 @@ The application records both money owed by the user and money owed to the user. 
 - **Two-way debt tracking:** Record amounts owed to and by the user in a single system.
 - **Balance dashboard:** Review outstanding obligations without manual calculation.
 - **Transaction history:** Maintain a complete record of debts and settlements.
-- **Account security:** Support authenticated access, password recovery, and additional verification.
 
 I built Debt Tracker because financial records should be precise even when the amounts are small. A clear ledger prevents misunderstandings and ensures that every obligation can be verified.
 
-The project was originally developed on Base44. Its source code is now maintained in this repository.
-
----
-
 ## Running it locally
 
-**About**
+Debt Tracker is a self-contained web application. It requires no account, no
+environment variables, and no backend service: entries and history are stored
+in the browser's local storage on the device where the app is used, so each
+device keeps its own ledger.
 
-View and Edit  your app on [Base44.com](http://Base44.com) 
+**Prerequisites:** Node.js and npm.
 
-This project contains everything you need to run your app locally.
-
-**Edit the code in your local development environment**
-
-Any change pushed to the repo will also be reflected in the Base44 Builder.
-
-**Prerequisites:** 
-
-1. Clone the repository using the project's Git URL 
-2. Navigate to the project directory
-3. Install dependencies: `npm install`
-4. Create an `.env.local` file and set the right environment variables
-
-```
-VITE_BASE44_APP_ID=your_app_id
-VITE_BASE44_APP_BASE_URL=your_backend_url
-
-e.g.
-VITE_BASE44_APP_ID=cbef744a8545c389ef439ea6
-VITE_BASE44_APP_BASE_URL=https://my-to-do-list-81bfaad7.base44.app
-```
-
-Run the app: `npm run dev`
-
-**Publish your changes**
-
-Open [Base44.com](http://Base44.com) and click on Publish.
-
-**Docs & Support**
-
-Documentation: [https://docs.base44.com/Integrations/Using-GitHub](https://docs.base44.com/Integrations/Using-GitHub)
-
-Support: [https://app.base44.com/support](https://app.base44.com/support)
+1. Clone the repository and navigate to the project directory.
+2. Install dependencies: `npm install`
+3. Start the development server: `npm run dev`
+4. Build for production: `npm run build` (output in `dist/`)

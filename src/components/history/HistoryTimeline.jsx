@@ -6,9 +6,9 @@ import { format } from 'date-fns';
 
 const actionConfig = {
   created: { icon: Plus, label: 'Created', color: 'bg-primary/10 text-primary border-primary/20' },
-  settled: { icon: Check, label: 'Settled', color: 'bg-emerald-500/10 text-emerald-700 border-emerald-500/20' },
-  edited: { icon: Pencil, label: 'Edited', color: 'bg-amber-500/10 text-amber-700 border-amber-500/20' },
-  deleted: { icon: Trash2, label: 'Deleted', color: 'bg-red-500/10 text-red-600 border-red-500/20' },
+  settled: { icon: Check, label: 'Settled', color: 'bg-[#5f7161]/10 text-[#4f6355] border-[#5f7161]/25' },
+  edited: { icon: Pencil, label: 'Edited', color: 'bg-stone-500/10 text-stone-600 border-stone-400/30' },
+  deleted: { icon: Trash2, label: 'Deleted', color: 'bg-[#a15c4d]/10 text-[#9a4f42] border-[#a15c4d]/25' },
 };
 
 export default function HistoryTimeline({ logs }) {
@@ -18,7 +18,8 @@ export default function HistoryTimeline({ logs }) {
         <div className="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-muted/60 mb-4">
           <Inbox className="w-6 h-6 text-muted-foreground" />
         </div>
-        <p className="text-muted-foreground text-sm">No history yet</p>
+        <p className="text-foreground text-sm font-medium">No history yet</p>
+        <p className="text-muted-foreground text-sm mt-1">Entries you create, settle, or delete will be logged here.</p>
       </div>
     );
   }

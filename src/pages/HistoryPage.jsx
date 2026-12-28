@@ -1,5 +1,5 @@
 import React from 'react';
-import { base44 } from '@/api/base44Client';
+import { localClient } from '@/api/localClient';
 import { useQuery } from '@tanstack/react-query';
 import { motion } from 'framer-motion';
 import HistoryTimeline from '@/components/history/HistoryTimeline';
@@ -7,7 +7,7 @@ import HistoryTimeline from '@/components/history/HistoryTimeline';
 export default function HistoryPage() {
   const { data: logs = [], isLoading } = useQuery({
     queryKey: ['history'],
-    queryFn: () => base44.entities.HistoryLog.list('-created_date', 100),
+    queryFn: () => localClient.entities.HistoryLog.list('-created_date', 100),
   });
 
   if (isLoading) {

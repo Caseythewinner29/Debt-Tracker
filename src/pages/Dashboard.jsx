@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { base44 } from '@/api/base44Client';
+import { localClient } from '@/api/localClient';
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import { Button } from '@/components/ui/button';
 import { Plus } from 'lucide-react';
@@ -15,13 +15,13 @@ export default function Dashboard() {
 
   const { data: debts = [], isLoading } = useQuery({
     queryKey: ['debts'],
-    queryFn: () => base44.entities.Debt.list('-created_date'),
+    queryFn: () => localClient.entities.Debt.list('-created_date'),
   });
 
   const createDebt = useMutation({
     mutationFn: async (data) => {
-      const debt = await base44.entities.Debt.create(data);
-      await base44.entities.HistoryLog.create({
+      const debt = await localClient.entities.Debt.create(data);
+      await localClient.entities.HistoryLog.create({
         debt_id: debt.id,
         action: 'created',
         person_name: data.person_name,
@@ -40,11 +40,11 @@ export default function Dashboard() {
 
   const settleDebt = useMutation({
     mutationFn: async (debt) => {
-      await base44.entities.Debt.update(debt.id, {
+      await localClient.entities.Debt.update(debt.id, {
         status: 'settled',
         settled_date: new Date().toISOString().split('T')[0],
       });
-      await base44.entities.HistoryLog.create({
+      await localClient.entities.HistoryLog.create({
         debt_id: debt.id,
         action: 'settled',
         person_name: debt.person_name,
@@ -61,7 +61,7 @@ export default function Dashboard() {
 
   const deleteDebt = useMutation({
     mutationFn: async (debt) => {
-      await base44.entities.HistoryLog.create({
+      await localClient.entities.HistoryLog.create({
         debt_id: debt.id,
         action: 'deleted',
         person_name: debt.person_name,
@@ -69,7 +69,7 @@ export default function Dashboard() {
         direction: debt.direction,
         details: `Deleted: ${debt.reason || 'No reason'}`,
       });
-      await base44.entities.Debt.delete(debt.id);
+      await localClient.entities.Debt.delete(debt.id);
     },
     onSuccess: () => {
       queryClient.invalidateQueries({ queryKey: ['debts'] });

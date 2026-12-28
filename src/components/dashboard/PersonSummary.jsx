@@ -30,13 +30,13 @@ export default function PersonSummary({ debts }) {
           >
             <div className="flex items-center gap-3">
               <div className={`w-8 h-8 rounded-lg flex items-center justify-center text-xs font-bold text-white ${
-                balance >= 0 ? 'bg-emerald-500' : 'bg-red-500'
+                balance >= 0 ? 'bg-[#5f7161]' : 'bg-[#a15c4d]'
               }`}>
                 {name.charAt(0).toUpperCase()}
               </div>
               <span className="text-sm font-medium">{name}</span>
             </div>
-            <span className={`text-sm font-bold ${balance >= 0 ? 'text-emerald-600' : 'text-red-600'}`}>
+            <span className={`text-sm font-bold ${balance >= 0 ? 'text-[#4f6355]' : 'text-[#9a4f42]'}`}>
               {balance >= 0 ? '+' : '-'}${Math.abs(balance).toFixed(2)}
             </span>
           </motion.div>
