@@ -1,19 +1,19 @@
 # Debt Tracker
 
-Hi, I'm Casey, and I made Debt Tracker because "I'll pay you back later" is how money just disappears.
+Debt Tracker is a personal-finance application I developed to record informal debts accurately and transparently. Small loans between individuals are frequently managed from memory, which creates ambiguity about amounts, repayment status, and whether a balance has already been settled.
 
-Debt Tracker keeps track of what I owe people and what people owe me. Every debt gets logged with who it is with and how much it is, so there is never a "wait, did you already pay me?" moment. The history page shows everything that has been settled, so I can always check.
+The application records both money owed by the user and money owed to the user. A dashboard presents current balances, while a permanent history preserves completed transactions for later reference.
 
-What it does:
+## Features
 
-- **Track both ways** - money I owe and money owed to me, in one place.
-- **Dashboard** - see my current balances at a glance instead of doing mental math.
-- **History** - a full log of past debts and payments, so nothing gets lost or argued about.
-- **Accounts** - sign in securely, with password reset and extra verification if I want it.
+- **Two-way debt tracking:** Record amounts owed to and by the user in a single system.
+- **Balance dashboard:** Review outstanding obligations without manual calculation.
+- **Transaction history:** Maintain a complete record of debts and settlements.
+- **Account security:** Support authenticated access, password recovery, and additional verification.
 
-I like my money organized and exact. If I lend someone five dollars, I want it written down somewhere that is not just my memory.
+I built Debt Tracker because financial records should be precise even when the amounts are small. A clear ledger prevents misunderstandings and ensures that every obligation can be verified.
 
-I originally built this on Base44 and copied the code here to GitHub so I have my own copy of it. The app still uses Base44 for its data and logins for now.
+The project was originally developed on Base44. Its source code is now maintained in this repository.
 
 ---
 
