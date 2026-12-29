@@ -7,18 +7,16 @@ const navItems = [
   { label: 'History', path: '/history', icon: History },
 ];
 
-// Calm, neutral shell: warm off-white background, white cards, one muted
-// sage accent, no gradients or glows, and no sign-out (there is no login).
 export default function AppLayout() {
   const location = useLocation();
 
   return (
-    <div className="min-h-screen bg-[#FAF9F6] text-stone-800 flex flex-col">
-      <header className="sticky top-0 z-50 bg-[#FAF9F6]/90 backdrop-blur border-b border-stone-200/70">
+    <div className="min-h-screen bg-background flex flex-col">
+      <header className="sticky top-0 z-50 bg-background/80 backdrop-blur-xl border-b border-border/50">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 flex items-center justify-between h-14">
           <Link to="/" className="flex items-center gap-2.5">
-            <div className="w-8 h-8 rounded-xl bg-[#5f7161]/15 flex items-center justify-center text-base" aria-hidden="true">
-              🧾
+            <div className="w-8 h-8 rounded-xl bg-primary flex items-center justify-center" aria-hidden="true">
+              <span className="text-primary-foreground font-bold text-sm">$</span>
             </div>
             <span className="font-heading text-lg font-semibold tracking-tight">Debt Tracker</span>
           </Link>
@@ -30,8 +28,8 @@ export default function AppLayout() {
                 to={item.path}
                 className={`flex items-center gap-2 px-3 py-1.5 rounded-lg text-sm font-medium transition-colors ${
                   location.pathname === item.path
-                    ? 'bg-[#5f7161]/10 text-[#4f6355]'
-                    : 'text-stone-500 hover:text-stone-800 hover:bg-stone-100'
+                    ? 'bg-primary/10 text-primary'
+                    : 'text-muted-foreground hover:text-foreground hover:bg-muted/50'
                 }`}
               >
                 <item.icon className="w-4 h-4" />
@@ -47,7 +45,7 @@ export default function AppLayout() {
       </main>
 
       <footer className="max-w-5xl w-full mx-auto px-4 sm:px-6 pb-10 pt-4 text-center">
-        <p className="text-xs text-stone-400">
+        <p className="text-xs text-muted-foreground">
           © {new Date().getFullYear()} Casey Goldstein. All rights reserved.
         </p>
       </footer>

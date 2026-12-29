@@ -36,7 +36,7 @@ export default function AddDebtDialog({ open, onClose, onSubmit }) {
               onClick={() => setForm({ ...form, direction: 'they_owe_me' })}
               className={`flex items-center justify-center gap-2 py-2.5 rounded-lg text-sm font-medium transition-all ${
                 form.direction === 'they_owe_me'
-                  ? 'bg-[#5f7161] text-white shadow-sm'
+                  ? 'bg-emerald-500 text-white shadow-sm'
                   : 'text-muted-foreground hover:text-foreground'
               }`}
             >
@@ -48,7 +48,7 @@ export default function AddDebtDialog({ open, onClose, onSubmit }) {
               onClick={() => setForm({ ...form, direction: 'i_owe_them' })}
               className={`flex items-center justify-center gap-2 py-2.5 rounded-lg text-sm font-medium transition-all ${
                 form.direction === 'i_owe_them'
-                  ? 'bg-[#a15c4d] text-white shadow-sm'
+                  ? 'bg-red-500 text-white shadow-sm'
                   : 'text-muted-foreground hover:text-foreground'
               }`}
             >

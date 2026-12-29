@@ -22,7 +22,7 @@ export default function DebtCard({ debt, onSettle, onDelete, index }) {
         <div className="flex items-start gap-3 min-w-0 flex-1">
           {/* Avatar */}
           <div className={`shrink-0 w-10 h-10 rounded-xl flex items-center justify-center text-sm font-bold text-white ${
-            isOwedToMe ? 'bg-[#5f7161]' : 'bg-[#a15c4d]'
+            isOwedToMe ? 'bg-emerald-500' : 'bg-red-500'
           }`}>
             {debt.person_name?.charAt(0)?.toUpperCase()}
           </div>
@@ -34,8 +34,8 @@ export default function DebtCard({ debt, onSettle, onDelete, index }) {
                 variant="secondary"
                 className={`text-[10px] font-medium px-2 py-0.5 rounded-full ${
                   isOwedToMe
-                    ? 'bg-[#5f7161]/10 text-[#4f6355] border-[#5f7161]/25'
-                    : 'bg-[#a15c4d]/10 text-[#9a4f42] border-[#a15c4d]/25'
+                    ? 'bg-emerald-500/10 text-emerald-700 border-emerald-500/20'
+                    : 'bg-red-500/10 text-red-600 border-red-500/20'
                 }`}
               >
                 {isOwedToMe ? (
@@ -64,7 +64,7 @@ export default function DebtCard({ debt, onSettle, onDelete, index }) {
 
         <div className="text-right shrink-0">
           <p className={`text-lg sm:text-xl font-bold font-heading ${
-            isOwedToMe ? 'text-[#4f6355]' : 'text-[#9a4f42]'
+            isOwedToMe ? 'text-emerald-600' : 'text-red-600'
           }`}>
             {isOwedToMe ? '+' : '-'}${debt.amount?.toFixed(2)}
           </p>
@@ -77,7 +77,7 @@ export default function DebtCard({ debt, onSettle, onDelete, index }) {
           <Button
             size="sm"
             onClick={() => onSettle(debt)}
-            className="rounded-xl h-8 text-xs font-medium bg-[#5f7161] hover:bg-[#4f6355] text-white flex-1 sm:flex-none"
+            className="rounded-xl h-8 text-xs font-medium bg-emerald-500 hover:bg-emerald-600 text-white flex-1 sm:flex-none"
           >
             <Check className="w-3.5 h-3.5 mr-1.5" />
             Mark as Settled

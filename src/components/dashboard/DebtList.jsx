@@ -58,8 +58,7 @@ export default function DebtList({ debts, onSettle, onDelete }) {
               <div className="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-muted/60 mb-4">
                 <Inbox className="w-6 h-6 text-muted-foreground" />
               </div>
-              <p className="text-foreground text-sm font-medium">No entries yet</p>
-              <p className="text-muted-foreground text-sm mt-1">Add your first entry with the Add Entry button above.</p>
+              <p className="text-muted-foreground text-sm">No entries found</p>
             </div>
           )}
         </AnimatePresence>
