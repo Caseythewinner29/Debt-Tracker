@@ -6,7 +6,7 @@
 
 @layer base {
   :root {
-    --background: 40 20% 98%;
+    --background: 220 50% 97.6%; /* #F6F8FC subtle blue undertone */
     --foreground: 220 20% 10%;
     --card: 0 0% 100%;
     --card-foreground: 220 20% 10%;
@@ -14,16 +14,16 @@
     --popover-foreground: 220 20% 10%;
     --primary: 250 60% 52%;
     --primary-foreground: 0 0% 100%;
-    --secondary: 40 30% 95%;
+    --secondary: 215 50% 95.3%; /* #EDF2F9 */
     --secondary-foreground: 220 20% 10%;
-    --muted: 40 20% 94%;
+    --muted: 215 50% 95.3%; /* #EDF2F9 */
     --muted-foreground: 220 10% 46%;
     --accent: 160 50% 45%;
     --accent-foreground: 0 0% 100%;
     --destructive: 0 72% 58%;
     --destructive-foreground: 0 0% 100%;
-    --border: 40 15% 90%;
-    --input: 40 15% 90%;
+    --border: 214 45% 89.2%; /* #D7E2F0 */
+    --input: 214 45% 89.2%; /* #D7E2F0 */
     --ring: 250 60% 52%;
     --chart-1: 250 60% 52%;
     --chart-2: 160 50% 45%;
@@ -35,13 +35,13 @@
     --font-body: 'Inter', sans-serif;
     --font-display: 'Playfair Display', serif;
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
-    --sidebar-background: 0 0% 98%;
+    --sidebar-background: 220 50% 97.6%;
     --sidebar-foreground: 240 5.3% 26.1%;
     --sidebar-primary: 240 5.9% 10%;
     --sidebar-primary-foreground: 0 0% 98%;
-    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent: 215 50% 95.3%;
     --sidebar-accent-foreground: 240 5.9% 10%;
-    --sidebar-border: 220 13% 91%;
+    --sidebar-border: 214 45% 89.2%;
     --sidebar-ring: 217.2 91.2% 59.8%;
   }
 
