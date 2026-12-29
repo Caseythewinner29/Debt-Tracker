@@ -1,5 +1,7 @@
 # Debt Tracker
 
+**Live site:** [https://debttrackerbycasey.vercel.app](https://debttrackerbycasey.vercel.app)
+
 Debt Tracker is a personal-finance application I developed to record informal debts accurately and transparently. Small loans between individuals are frequently managed from memory, which creates ambiguity about amounts, repayment status, and whether a balance has already been settled.
 
 The application records both money owed by the user and money owed to the user. A dashboard presents current balances, while a permanent history preserves completed transactions for later reference.
